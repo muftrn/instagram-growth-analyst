@@ -8,7 +8,7 @@
 - 💡 **Explainable recommendations** — 23 rules, each citing the number that triggered it. Thresholds live in [`benchmarks.json`](igrowth/benchmarks.json) and can be overridden per niche.
 - 🌍 **Multilingual** — reports in English, Türkçe, Español, Português, Français, Deutsch, Italiano, العربية (RTL), हिन्दी, Bahasa Indonesia, Русский. Captions are analyzed in all of them (language detection, CTA words, hashtags).
 - 🤖 **Agent-ready** — one skill + prompt library for Claude Code, Codex and Antigravity; the agent writes hooks, captions, Reel scripts, bios and calendars in the *creator's* language based on the numbers.
-- 📦 **Zero dependencies** — Python ≥ 3.9 standard library. Your data never leaves your machine (except when you call the official API yourself).
+- 📦 **Zero dependencies** — Python ≥ 3.10 standard library. Your data never leaves your machine (except when you call the official API yourself).
 
 ## Quick start
 ```bash

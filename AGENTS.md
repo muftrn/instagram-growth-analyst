@@ -5,7 +5,7 @@ Claude Code reads this through `CLAUDE.md`; Antigravity/Gemini also through `GEM
 
 ## What this repo is
 A toolkit that analyzes an Instagram account's content and gives explainable growth advice.
-- `igrowth/` — Python package, **standard library only** (Python ≥ 3.9). Deterministic: same input → same numbers.
+- `igrowth/` — Python package, **standard library only** (Python ≥ 3.10). Deterministic: same input → same numbers.
   - `loaders.py` CSV/JSON/Instagram-export/Graph-API → `Post`, `Profile` (multilingual column aliases)
   - `text.py` caption features: hashtags, hook, CTA (12 languages), language detection
   - `metrics.py` all numbers → `analysis.json`; `benchmarks.json` thresholds

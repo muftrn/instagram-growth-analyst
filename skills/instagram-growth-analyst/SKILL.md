@@ -8,7 +8,7 @@ description: Analyze an Instagram account's posts (CSV/JSON exports, Instagram d
 Numbers come from the deterministic `igrowth` CLI; you add the judgment and the creative work. Never invent metrics.
 
 ## 0. Setup (once)
-- Inside this repo: `python -m igrowth ...` works with no install (Python ≥ 3.9, stdlib only).
+- Inside this repo: `python -m igrowth ...` works with no install (Python ≥ 3.10, stdlib only).
 - Anywhere else: `pip install git+<this repo URL>` then use `igrowth ...`.
 - Windows: if `--tz Europe/Istanbul` fails, `pip install tzdata` or pass `--tz +03:00`.
 

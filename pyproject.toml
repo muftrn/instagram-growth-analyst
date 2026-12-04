@@ -7,7 +7,7 @@ name = "instagram-growth-analyst"
 version = "0.1.0"
 description = "Analyze Instagram content and get explainable, multilingual growth recommendations. Works with Claude Code, OpenAI Codex and Google Antigravity."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 keywords = ["instagram", "analytics", "social-media", "creator", "growth", "ai-agent", "claude", "codex", "antigravity"]
 dependencies = []

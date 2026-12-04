@@ -7,7 +7,7 @@
 - **Öneriler:** 23 kural; her öneri kendisini tetikleyen sayıyı gösterir. Eşikler `igrowth/benchmarks.json` içinde, nişinize göre değiştirilebilir.
 - **Diller:** İngilizce, Türkçe, İspanyolca, Portekizce, Fransızca, Almanca, İtalyanca, Arapça (sağdan sola), Hintçe, Endonezce, Rusça. Açıklamalar bu dillerin hepsinde analiz edilir.
 - **Ajan desteği:** Ortak skill ve komut kütüphanesi; ajan, sayılara dayanarak kanca, açıklama, Reels senaryosu, biyografi ve içerik takvimini **içerik üreticisinin dilinde** yazar.
-- **Bağımlılık yok:** Python 3.9+ standart kütüphanesi. Verileriniz bilgisayarınızdan çıkmaz.
+- **Bağımlılık yok:** Python 3.10+ standart kütüphanesi. Verileriniz bilgisayarınızdan çıkmaz.
 
 ## Hızlı başlangıç
 ```powershell
