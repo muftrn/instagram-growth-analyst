@@ -1,0 +1,27 @@
+{
+  "username": "demo.mutfak",
+  "followers": 12400,
+  "niche": "pratik ev yemekleri / practical home cooking",
+  "language": "tr",
+  "goal": "takipçi artışı ve marka iş birlikleri",
+  "timezone": "Europe/Istanbul",
+  "bio": "Pratik tarifler 🍳 | Yeni tarif her gün",
+  "follower_history": [
+    {
+      "date": "2026-08-01",
+      "followers": 11650
+    },
+    {
+      "date": "2026-09-01",
+      "followers": 11890
+    },
+    {
+      "date": "2026-10-01",
+      "followers": 12150
+    },
+    {
+      "date": "2026-11-01",
+      "followers": 12400
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "username": "your.handle",
+  "followers": 10000,
+  "following": 500,
+  "niche": "what the account is about",
+  "language": "en",
+  "goal": "followers | sales | community | brand deals",
+  "timezone": "Europe/Istanbul",
+  "bio": "Current bio text",
+  "follower_history": [
+    {"date": "2026-10-01", "followers": 9600},
+    {"date": "2026-11-01", "followers": 10000}
+  ]
+}

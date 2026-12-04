@@ -1,0 +1,13 @@
+# personal data & outputs — never commit
+data/
+reports/
+.env
+*.token
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
