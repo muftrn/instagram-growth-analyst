@@ -9,7 +9,13 @@
 - **Ajan desteği:** Ortak skill ve komut kütüphanesi; ajan, sayılara dayanarak kanca, açıklama, Reels senaryosu, biyografi ve içerik takvimini **içerik üreticisinin dilinde** yazar.
 - **Bağımlılık yok:** Python 3.10+ standart kütüphanesi. Verileriniz bilgisayarınızdan çıkmaz.
 
-## Hızlı başlangıç
+## En kolay yol (komut yok)
+1. [Python 3.10+](https://www.python.org/downloads/) kurun (kurulumda **"Add python.exe to PATH"** kutusunu işaretleyin).
+2. [ZIP'i indirin](https://github.com/muftrn/instagram-growth-analyst/archive/refs/heads/main.zip) ve klasöre çıkarın.
+3. **`baslat.bat`** dosyasına çift tıklayın (Mac/Linux: `start.sh`).
+4. *Örnek veriyle dene* ya da *Kendi verimi analiz et* seçin; dışa aktardığınız CSV dosyasını pencereye sürükleyin. Rapor tarayıcıda açılır.
+
+## Hızlı başlangıç (terminal)
 ```powershell
 git clone https://github.com/muftrn/instagram-growth-analyst.git
 cd instagram-growth-analyst

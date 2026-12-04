@@ -10,7 +10,13 @@
 - 🤖 **Agent-ready** — one skill + prompt library for Claude Code, Codex and Antigravity; the agent writes hooks, captions, Reel scripts, bios and calendars in the *creator's* language based on the numbers.
 - 📦 **Zero dependencies** — Python ≥ 3.10 standard library. Your data never leaves your machine (except when you call the official API yourself).
 
-## Quick start
+## Easiest way (no commands)
+1. Install [Python 3.10+](https://www.python.org/downloads/) (Windows: tick **"Add python.exe to PATH"**).
+2. [Download the ZIP](https://github.com/muftrn/instagram-growth-analyst/archive/refs/heads/main.zip) and unzip it.
+3. Double-click **`start.bat`** (Windows, English) / **`baslat.bat`** (Windows, Turkish) / **`start.sh`** (macOS/Linux).
+4. Pick *Try with sample data*, or *Analyze my data* and drag your exported CSV into the window. The report opens in your browser.
+
+## Quick start (terminal)
 ```bash
 git clone https://github.com/muftrn/instagram-growth-analyst.git
 cd instagram-growth-analyst

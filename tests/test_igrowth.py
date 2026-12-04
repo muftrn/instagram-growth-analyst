@@ -166,6 +166,27 @@ class LocaleTests(unittest.TestCase):
         self.assertEqual(i18n.fmt_num(None, "tr"), "–")
 
 
+class WizardTests(unittest.TestCase):
+    def test_wizard_demo_and_drag_path(self):
+        import builtins
+        import webbrowser
+        from unittest import mock
+        from igrowth import wizard
+        tmp = Path(tempfile.mkdtemp())
+        answers = iter(["﻿2", "", "1", f'"{SAMPLE}"', "12400", "tr", "", "0"])
+        try:
+            with mock.patch.object(wizard, "ROOT", tmp), mock.patch.object(wizard, "DATA", tmp / "data"),                     mock.patch.object(builtins, "input", lambda *_: next(answers)),                     mock.patch.object(webbrowser, "open", lambda *a, **k: True), mock.patch("builtins.print"):
+                self.assertEqual(wizard.main("tr"), 0)
+            self.assertEqual(len(list((tmp / "reports").glob("*/report.html"))), 1)
+        finally:
+            shutil.rmtree(tmp)
+
+    def test_clean_path(self):
+        from igrowth.wizard import _clean_path
+        self.assertEqual(_clean_path(" '/a b/c.csv' "), Path("/a b/c.csv"))
+        self.assertEqual(_clean_path("& 'C:/x/y.csv'"), Path("C:/x/y.csv"))
+
+
 class RepoTests(unittest.TestCase):
     def test_skill_copies_in_sync(self):
         src = (ROOT / "skills" / "instagram-growth-analyst" / "SKILL.md").read_text("utf-8")
