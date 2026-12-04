@@ -11,7 +11,7 @@
 
 ## Hızlı başlangıç
 ```powershell
-git clone https://github.com/<kullanici>/instagram-growth-analyst.git
+git clone https://github.com/muftrn/instagram-growth-analyst.git
 cd instagram-growth-analyst
 python -m igrowth analyze --posts examples/sample_posts.csv --profile examples/sample_profile.json --lang tr --tz Europe/Istanbul --out reports/demo
 ```

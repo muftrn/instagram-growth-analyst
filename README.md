@@ -12,7 +12,7 @@
 
 ## Quick start
 ```bash
-git clone https://github.com/<you>/instagram-growth-analyst.git
+git clone https://github.com/muftrn/instagram-growth-analyst.git
 cd instagram-growth-analyst
 python -m igrowth analyze --posts examples/sample_posts.csv --profile examples/sample_profile.json --lang en --out reports/demo
 ```
@@ -39,7 +39,7 @@ Install as a command (optional): `pip install .` → `igrowth analyze ...`
 | **Google Antigravity (agy)** | `AGENTS.md`/`GEMINI.md`, `.agent/rules/`, `.agent/skills/`, `.agent/workflows/` | Open the folder, use `/ig-analyze`, `/ig-audit`, `/ig-hooks`, `/ig-calendar` |
 | Others (Cursor, Gemini CLI, Copilot…) | `AGENTS.md` | Ask the same way |
 
-Use the skill outside this repo: copy `skills/instagram-growth-analyst` into `~/.claude/skills/`, `~/.codex/skills/` (or `~/.agents/skills/`) or Antigravity's global skills folder, and `pip install git+https://github.com/<you>/instagram-growth-analyst.git` so `igrowth` is on PATH.
+Use the skill outside this repo: copy `skills/instagram-growth-analyst` into `~/.claude/skills/`, `~/.codex/skills/` (or `~/.agents/skills/`) or Antigravity's global skills folder, and `pip install git+https://github.com/muftrn/instagram-growth-analyst.git` so `igrowth` is on PATH.
 
 ### Prompt library (`igrowth prompt <name>`)
 `content-audit` · `hooks-captions` · `content-calendar` · `profile-optimization` · `reel-scripts` · `competitor-benchmark`
